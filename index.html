@@ -1,10 +1,67 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <title>$Title$</title>
+    <meta charset="UTF-8" />
+    <title>Конвертер валют</title>
+    <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-$END$
+
+<div class="container">
+    <h1>Конвертер валют</h1>
+
+    <div class="input-wrap">
+        <input id="amount" type="number" placeholder="0" min="0" />
+        <span>KGS 🇰🇬</span>
+    </div>
+
+    <div class="cards" id="cards" style="display: none;">
+
+        <div class="card">
+            <div class="card-left">
+                <div class="card-flag">🇺🇸</div>
+                <div>
+                    <div class="card-code">USD</div>
+                    <div class="card-name">Доллар США</div>
+                </div>
+            </div>
+            <div class="card-right">
+                <div class="card-amount" id="usd">0.00</div>
+                <div class="card-symbol">$</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-left">
+                <div class="card-flag">🇪🇺</div>
+                <div>
+                    <div class="card-code">EUR</div>
+                    <div class="card-name">Евро</div>
+                </div>
+            </div>
+            <div class="card-right">
+                <div class="card-amount" id="eur">0.00</div>
+                <div class="card-symbol">€</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-left">
+                <div class="card-flag">🇨🇳</div>
+                <div>
+                    <div class="card-code">CNY</div>
+                    <div class="card-name">Китайский юань</div>
+                </div>
+            </div>
+            <div class="card-right">
+                <div class="card-amount" id="cny">0.00</div>
+                <div class="card-symbol">¥</div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
 </body>
 </html>
